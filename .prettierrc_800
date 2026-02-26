@@ -1,0 +1,6 @@
+{
+    "singleQuote": true,
+    "semi": true,
+    "printWidth": 800,
+    "endOfLine": "auto"
+}

@@ -1,0 +1,3 @@
+[submodule "src/components/qnatk"]
+	path = src/components/qnatk
+	url = https://github.com/gowrav-vishwakarma/qnatk-q.git
